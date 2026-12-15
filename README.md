@@ -1,83 +1,41 @@
-<!-- Colourful header: wave banner (capsule-render) + animated typing line (readme-typing-svg) -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,50:E100FF,100:00D4FF&height=200&section=header&text=Hi%2C%20I%27m%20Harshita%20Bajpai%20%F0%9F%91%8B&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38" alt="Header" />
-</p>
+# Harshita Bajpai
 
-<p align="center">
-  <a href="https://github.com/BajpaiH22">
-    <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3500&pause=800&color=E100FF&center=true&vCenter=true&width=720&lines=AI+Engineer+%C2%B7+RAG+%C2%B7+AI+Agents+(MCP);Trustworthy+AI+for+health+and+the+public+sector;12+years+in+IT%3A+India+%E2%86%92+Netherlands+%E2%86%92+Switzerland;MSc+Digital+Business+Administration+%40+BFH" alt="Typing SVG" />
-  </a>
-</p>
+Software and AI engineer in Switzerland. 12 years in IT across India, the Netherlands and Switzerland: PL/SQL at TCS, C# for research platforms at the University of Twente, research software at TU/e, a Flutter sensor app at SensorX, and today LLM applications that are checked in code, not trusted blindly. MSc Digital Business Administration at BFH; master thesis co-supervised at ETH Zurich on whether glucose-prediction models work equally well for all patient groups.
 
-<p align="center">
-  <a href="https://kaggle.com/code/harshitabaj"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
-  <img src="https://img.shields.io/badge/Based%20in-Switzerland-FF0000?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Switzerland" />
-  <img src="https://komarev.com/ghpvc/?username=BajpaiH22&style=for-the-badge&color=blueviolet&label=Profile+views" alt="Profile views" />
-</p>
+**Stack:** Python · C# · TypeScript · Dart / Flutter · SQL / PL/SQL · R · pytest · Docker · Google Cloud Run · GitHub Actions · Streamlit · SQLite
 
 ---
 
-### 🙋‍♀️ About me
+## Selected projects
 
-Developer and AI engineer with **12 years in IT** across India, the Netherlands and Switzerland. I build **LLM applications, RAG assistants and AI agents (MCP)**, with guardrails, tests and cloud deployment, and I am completing an **MSc in Digital Business Administration at BFH**.
+### Grüezi Deutsch: level-checked German practice dialogues (MSc, 2026)
+German learners in Switzerland need practice texts at their level and in Swiss Standard German. A language model plans and writes the dialogue; Python then checks it against CEFR word lists, sentence limits, a Helvetism list and LanguageTool (de-CH), and sends only the failing lines back for repair (max 3 loops). Learners get gap-fill, reorder and comprehension exercises, and target words come back with SM-2 spaced repetition.
+- Plan → write → check → repair pipeline; every model call logged (model, tokens, seconds, cost)
+- Model comparison on the same checks (gpt-4o-mini, DeepSeek, Llama 3.1 8B); switching off hidden reasoning cut generation from about 64 s to about 9 s per dialogue
+- 218 pytest tests for the checks, the repair loop and the SM-2 scheduler
+- Streamlit · Python · spaCy · LanguageTool · OpenRouter · SQLite · pytest
+- Team project of four students; I developed the app. → [gruezi-deutsch-app](https://github.com/BajpaiH22/gruezi-deutsch-app) · [slide deck](https://github.com/BajpaiH22/gruezi-deutsch-deck)
 
-- I’m currently working on **an AI document-analysis app that answers only with cited sources** (Python, Jinja, Docker, Google Cloud Run) and my master thesis **"Who Does Glycemic AI Work For?"**, a fairness evaluation of open glucose-prediction models on public CGM data
-- I’m looking to collaborate on **fairness and evaluation of clinical AI**, **AI assistants for municipalities and the public sector**, and **open-source MCP tools**
-- I’m looking for help with **end-to-end evaluation of LLM apps** (expected answers, recall and precision, LLM-as-judge) and **open CGM / wearable datasets**
-- I’m currently learning **MLOps and LLM evaluation**, **Next.js**, and **German** (B1, telc exam in January 2027)
-- Ask me about **RAG, MCP servers, Claude Code workflows, prompt guardrails, GDPR in research IT, and wearables like the Empatica E4**
-- Fun fact: **I once built a wristband app that noticed stress and suggested a walk or a bath. When I am not coding, I paint and dance to old Indian classics.**
+### AI-assisted risk analysis for insurance advisors (MSc, 2026)
+Python application that turns company information and documents into a source-backed risk analysis for the Swiss insurance market, in German. Document ingestion with chunking and two-level retrieval (keyword shortlist, then embedding filter); answers cite their sources and refuse when the sources do not cover the question.
+- pytest suite in mock-LLM mode on every pull request; prompt-contract tests for citation, refusal and anti-hallucination
+- Docker (Tesseract OCR, non-root) on Google Cloud Run; keys in Secret Manager; rollback via revisions
+- Python · Jinja · OpenAI API · Docker · Google Cloud Run · pytest
+- Code private (MSc project with an industry partner); demo on request.
 
----
+### Pretrained model evaluation for my master thesis (2026)
+Replicated the preprocessing and zero-shot inference of GPFormer, a pretrained glucose-forecasting transformer, with the authors' released weights on 161,751 inputs from 221 participants: 5-minute resampling, gap filling without future leakage, inference on 1,000 subsets stratified by age and sex; 30-minute RMSE 23.0 mg/dL, inside the published range. Earlier: Python checks of about 62.6 million CGM readings across 9 datasets for demographic coverage.
 
-### 🛠️ Languages and tools
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,r,ts,js,flutter,dart,docker,gcp,git,github,githubactions,linux,postgres,vscode&perline=7" alt="Skills" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/OpenAI%20API-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI API" />
-  <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude Code" />
-  <img src="https://img.shields.io/badge/GitHub%20Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white" alt="GitHub Copilot" />
-  <img src="https://img.shields.io/badge/Cursor-111111?style=flat-square&logo=cursor&logoColor=white" alt="Cursor" />
-  <img src="https://img.shields.io/badge/RAG-FF6F00?style=flat-square" alt="RAG" />
-  <img src="https://img.shields.io/badge/MCP-00B894?style=flat-square" alt="MCP" />
-  <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="pytest" />
-  <img src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white" alt="Jira" />
-  <img src="https://img.shields.io/badge/Confluence-172B4D?style=flat-square&logo=confluence&logoColor=white" alt="Confluence" />
-  <img src="https://img.shields.io/badge/GDPR-2E7D32?style=flat-square" alt="GDPR" />
-</p>
-
----
-
-### 🚀 Featured projects
-
-| Project | What it does | Stack |
+### More
+| Project | What | Stack |
 |---|---|---|
-| 🏛️ [MigrationAIToolGemeinde](https://github.com/BajpaiH22/MigrationAIToolGemeinde) | RAG assistant prototype for Swiss municipality websites | TypeScript · GitHub Actions |
-| 🧭 [travel-planner-mcp](https://github.com/BajpaiH22/travel-planner-mcp) | Agentic travel planner as an MCP server | Python · FastMCP · Docker |
-| 🩺 [diabetes-ml-analysis](https://github.com/BajpaiH22/diabetes-ml-analysis) | Diabetes marker analysis and data-bias investigation | R · Quarto |
-| 📡 [flutter-ble-app](https://github.com/BajpaiH22/flutter-ble-app) | Bluetooth Low Energy app for iOS and Android | Flutter · Dart |
+| [diabetes-ml-analysis](https://github.com/BajpaiH22/diabetes-ml-analysis) | 3,000 patient records; found and corrected a structural bias (~51 % gestational cases); K-means | Python |
+| [flutter-ble-app](https://github.com/BajpaiH22/flutter-ble-app) | Bluetooth Low Energy sensor app with GPS, CSV logging, alarms and map view; iOS and Android | Flutter, Dart |
+| [travel-planner-mcp](https://github.com/BajpaiH22/travel-planner-mcp) | MCP server with tools for weather, places, itineraries and distances, used from Claude Desktop | Python, FastMCP, Docker |
+| [MigrationAIToolGemeinde](https://github.com/BajpaiH22/MigrationAIToolGemeinde) | RAG assistant that can be attached to a municipality website; deployed with GitHub Actions | TypeScript |
+
+**Earlier work (not on GitHub):** C# (WPF) desktop app for the Empatica E4 wristband with its SDK and BLE; Unity C# VR research platforms with the Cyberith Virtualizer (5 research projects); survey code in HTML and JavaScript for more than 50 research projects at TU/e.
 
 ---
 
-<!-- GitHub stats cards: the public stats/streak services were down on 03.11.2026 (503 / timeout).
-     Uncomment this block later if they work again, otherwise broken images would show on the profile.
-### 📊 GitHub stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=BajpaiH22&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BajpaiH22&layout=compact&theme=radical&hide_border=true" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=BajpaiH22&theme=radical&hide_border=true" alt="GitHub streak" />
-</p>
-
--->
-
-<!-- Colourful footer wave -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:E100FF,100:7F00FF&height=120&section=footer" alt="Footer" />
-</p>
+[Kaggle](https://www.kaggle.com/code/harshitabaj) · Central Switzerland
