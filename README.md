@@ -21,7 +21,8 @@ Python application that turns company information and documents into a source-ba
 - pytest suite in mock-LLM mode on every pull request; prompt-contract tests for citation, refusal and anti-hallucination
 - Docker (Tesseract OCR, non-root) on Google Cloud Run; keys in Secret Manager; rollback via revisions
 - Python · Jinja · OpenAI API · Docker · Google Cloud Run · pytest
-- Code private (MSc project with an industry partner); demo on request.
+- Privacy layer (mine): personal data is pseudonymised before any text reaches a model; 585 pytest tests; CI with black, ruff and mypy on every pull request
+- Code private (MSc project with an industry partner); demo on request. → [Architecture showcase](https://github.com/BajpaiH22/riskai-architecture)
 
 ### Pretrained model evaluation for my master thesis (2026)
 Replicated the preprocessing and zero-shot inference of GPFormer, a pretrained glucose-forecasting transformer, with the authors' released weights on 161,751 inputs from 221 participants: 5-minute resampling, gap filling without future leakage, inference on 1,000 subsets stratified by age and sex; 30-minute RMSE 23.0 mg/dL, inside the published range. Earlier: Python checks of about 62.6 million CGM readings across 9 datasets for demographic coverage.
